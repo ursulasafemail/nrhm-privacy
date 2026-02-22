@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — NR Housemate Match</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 760px; margin: 0 auto; padding: 32px 24px; color: #2D2420; background: #FFF8F0; line-height: 1.7; }
+    h1 { color: #C1694F; font-size: 26px; }
+    h2 { color: #2D4A3E; font-size: 18px; margin-top: 32px; border-bottom: 2px solid #FFE8D6; padding-bottom: 6px; }
+    h3 { color: #2D2420; font-size: 15px; margin-top: 20px; }
+    p, li { font-size: 14px; color: #3D3430; }
+    ul { padding-left: 20px; }
+    a { color: #C1694F; }
+    .updated { font-size: 13px; color: #7A6E66; margin-bottom: 24px; }
+    .contact { background: #F5EDE6; border: 1px solid #FFE8D6; border-radius: 10px; padding: 16px; margin-top: 32px; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">NR Housemate Match &nbsp;·&nbsp; Last updated: February 2026</p>
+
+<p>NR Housemate Match ("we", "our", or "the app") is a community matching service that helps people find compatible housemates in the Northern Rivers region of NSW, Australia. This Privacy Policy explains what personal information we collect, how we use it, who we share it with, and your rights over your data.</p>
+
+<p>By using NR Housemate Match, you agree to the practices described in this policy. If you do not agree, please do not use the app.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>Account information</h3>
+<ul>
+  <li>Email address — used for authentication and account recovery</li>
+  <li>Password — stored as a secure hash by Firebase Authentication; we never see it in plain text</li>
+</ul>
+
+<h3>Profile information (you choose what to share)</h3>
+<ul>
+  <li>Display name (does not need to be your real name)</li>
+  <li>Age group (Young / Middle-aged / Senior / Prefer not to say)</li>
+  <li>Gender identity (optional; used only to match housemate gender preferences)</li>
+  <li>Phone number (optional; stored privately and never shown as text to other users)</li>
+  <li>Location — towns or suburbs in the Northern Rivers you are willing to live in</li>
+  <li>Life situation, biography, and housing preferences</li>
+  <li>Lifestyle preferences (schedule, noise level, tidiness, cooking, etc.)</li>
+  <li>Household information (smoking, alcohol, pets, children)</li>
+  <li>Financial details for collaborators (employment stability, deposit range, pre-approval status) — for matching purposes only; not financial advice</li>
+  <li>Accessibility needs and disability or health information (entirely opt-in; only visible to matches you approve)</li>
+  <li>Housing situation (including indicators of housing insecurity) — used to flag priority matching and suggest local support services</li>
+  <li>Verification status (phone shared, ID verified, police check)</li>
+</ul>
+
+<h3>Photos</h3>
+<ul>
+  <li>Photos you voluntarily upload to your profile</li>
+  <li>All photos are reviewed before being shown to other users (automated safety screening followed by manual admin review)</li>
+  <li>Photos are stored in Firebase Storage</li>
+</ul>
+
+<h3>Messages</h3>
+<ul>
+  <li>Messages you send to other users via the in-app messaging feature</li>
+  <li>Message content is stored in Firestore and is accessible to both parties in the conversation</li>
+</ul>
+
+<h3>Usage and technical data</h3>
+<ul>
+  <li>We do not use analytics SDKs or advertising trackers</li>
+  <li>Firebase may collect basic technical data (device type, OS version, connection info) as part of its standard operation — see <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a></li>
+</ul>
+
+<h2>2. How We Use Your Information</h2>
+<ul>
+  <li><strong>Matching:</strong> Your profile data is used to calculate compatibility scores with other users and show you relevant matches</li>
+  <li><strong>Messaging:</strong> To enable in-app communication between matched users</li>
+  <li><strong>Safety:</strong> To screen photos for inappropriate content, investigate reports, and protect users from harm</li>
+  <li><strong>Support referrals:</strong> If you indicate housing insecurity or vulnerability, we may suggest relevant local support services within the app — we do not contact those services on your behalf</li>
+  <li><strong>Account management:</strong> To authenticate you and allow you to update or delete your data</li>
+</ul>
+
+<p>We do not use your data for advertising, do not sell it to third parties, and do not use it for any purpose beyond running this matching service.</p>
+
+<h2>3. Who Can See Your Information</h2>
+
+<h3>Other users</h3>
+<p>Other registered users can see your public profile, which includes your display name, photos (if approved), age group, role, selected towns (subject to your location display setting), bio, lifestyle and household preferences, and verification badges. Sensitive fields — including your email address, phone number, gender identity, disability notes, risk factors, and financial details — are never shown to other users in text form.</p>
+
+<h3>Location privacy settings</h3>
+<p>You control how your location is shown: full suburb names, "Northern Rivers" only, or "Location private" until after matching.</p>
+
+<h3>Admin</h3>
+<p>The app administrator (a single named person) can view pending photo submissions for moderation purposes and review reported profiles. The admin does not have access to your messages.</p>
+
+<h3>Third-party services</h3>
+<ul>
+  <li><strong>Firebase (Google):</strong> Authentication, Firestore database, and Storage are provided by Google Firebase. Data is processed under Google's terms. See <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></li>
+  <li><strong>Google Cloud Vision API:</strong> Photos you upload are automatically screened by Google Cloud Vision's SafeSearch API for inappropriate content. The image is sent to Google's API for analysis; results are stored in your profile record.</li>
+</ul>
+
+<p>No other third parties receive your data.</p>
+
+<h2>4. Data Retention</h2>
+<ul>
+  <li>Your profile data is retained for as long as your account is active</li>
+  <li>If you delete your account, your Firestore profile document and Firebase Authentication record are permanently deleted</li>
+  <li>Photos stored in Firebase Storage are deleted when you remove them or when your account is deleted</li>
+  <li>Messages in deleted conversations may persist briefly due to Firebase propagation delays</li>
+</ul>
+
+<h2>5. Your Rights</h2>
+<p>You have the right to:</p>
+<ul>
+  <li><strong>Access</strong> the data we hold about you — your profile is visible to you in the app at any time</li>
+  <li><strong>Correct</strong> your data — edit your profile at any time from the app</li>
+  <li><strong>Delete</strong> your data — use Settings → Delete my account to permanently remove your profile and authentication record</li>
+  <li><strong>Pause</strong> your profile — temporarily hide yourself from other users' matches without deleting your data</li>
+  <li><strong>Export</strong> your agreement document — use the Agreement screen to generate a PDF of your co-living discussion record</li>
+</ul>
+
+<p>For requests you cannot complete in-app, contact us at the address below.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>NR Housemate Match is intended for adults aged 18 and over. We do not knowingly collect data from anyone under 18. If you believe a minor has created an account, please contact us immediately.</p>
+
+<h2>7. Security</h2>
+<p>All data is stored in Google Firebase, which applies industry-standard encryption in transit (TLS) and at rest. Passwords are never stored in plain text. Photos are reviewed before public display. We take reasonable steps to protect your information, but no internet service can guarantee absolute security — please use a strong unique password and sign out on shared devices.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>If we make material changes to this policy, we will update the "Last updated" date at the top of this page. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+<div class="contact">
+  <h2 style="margin-top:0;border:none;padding:0;">9. Contact Us</h2>
+  <p>If you have questions about this policy, your data, or want to exercise your rights, contact:</p>
+  <p><strong>NR Housemate Match</strong><br/>
+  Northern Rivers, NSW, Australia<br/>
+  Email: <a href="mailto:ursulasafemail@gmail.com">ursulasafemail@gmail.com</a></p>
+</div>
+
+</body>
+</html>
